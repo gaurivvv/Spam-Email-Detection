@@ -1,0 +1,7 @@
+email_text,label
+"Congratulations! You won a free ticket",spam
+"Hi, can we meet tomorrow at 5pm?",ham
+"Exclusive offer just for you, click now!",spam
+"Reminder about your assignment deadline",ham
+"You have been selected for a prize",spam
+"Let's have lunch together tomorrow",ham
